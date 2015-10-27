@@ -11,34 +11,37 @@ For added functionality, ORCA uses [velocity templates](http://velocity.apache.o
 
 ORCA templates follow the Velocity syntax which can be used to replace several key properties that are assigned by ORCA after the slice request is submitted.     These properties include MACs and IP addresses assigned to data plane interfaces and the unique name assigned to each object.
 
-|| Velocity variable || Description  || 
-|| $self  ||  Refers to the virtual machine on which the script will be executed  || 
-|| $<nodeName>   || Refers to the virtual machine with the specified name (as in $node1) || 
-|| $<groupName>   || Refers to a group of virtual machines (as an array; as in $group1) ||
-|| $sliceName  ||  Refers to the name/urn of the slice  || 
-|| $userDN  ||  Refers to the user who created the slice  || 
-|| $sliceID  ||  Refers to the guid ID of the slice  || 
+| Velocity variable | Description  |
+|---|---  
+| $self  |  Refers to the virtual machine on which the script will be executed  |
+| $<nodeName>   | Refers to the virtual machine with the specified name (as in $node1) |
+| $<groupName>   | Refers to a group of virtual machines (as an array; as in $group1) |
+| $sliceName  |  Refers to the name/urn of the slice  | 
+| $userDN  |  Refers to the user who created the slice  |
+| $sliceID  |  Refers to the guid ID of the slice  | 
 
 
 The $self and $<nodeName> variables refer to individual virtual machine objects.   These objects 
 
-|| Properties of virtual machines ||    notes ||  examples ||
-|| IP("link name") ||  Refers to the IP address of the interface assigned to the link called "link name"  ||   $self.IP("link0"), $node0.IP("link0") ||
-|| MAC("link name") ||  Refers to the MAC of the interface assigned to the link called "link name"   || $self.MAC("link0"), $node0.MAC("link0") ||
-|| Name() || Refers to the name assigned by ORCA to the virtual machine || $self.Name(), $node0.Name() || 
+| Properties of virtual machines |    notes |  examples |
+|---|---|---|
+| IP("link name") |  Refers to the IP address of the interface assigned to the link called "link name"  |  $self.IP("link0"), $node0.IP("link0") |
+| MAC("link name") |  Refers to the MAC of the interface assigned to the link called "link name"   | $self.MAC("link0"), $node0.MAC("link0") |
+| Name() | Refers to the name assigned by ORCA to the virtual machine | $self.Name(), $node0.Name() | 
 
 Group objects are simply arrays of virtual machine objects.   Groups are referred to by name and virtual machines with in a group are referred to by the group name with a corresponding index.  
 
-|| Properties of groups ||    notes ||  examples ||
-|| size() ||  Refers number of virtual machines in the group  ||   $NodeGroup0.size() ||
-|| get(index) ||  Refers to a specific virtual machine within a group   || $NodeGroup0.get(0) ||
+| Properties of groups |    notes |  examples |
+|--- |--- |--- |
+| size() |  Refers number of virtual machines in the group  |   $NodeGroup0.size() |
+| get(index) |  Refers to a specific virtual machine within a group   | $NodeGroup0.get(0) |
 
 Individual virtual machines with a group have the same properties as individual virtual machines.
 
-|| $NodeGroup0.get(0).IP("link name") || Refers to the IP address of interface assigned to the link called "link name"  in the first virtual machine in the group || 
-|| $NodeGroup0.get(0).MAC("link name")  ||  Refers to the MAC of the interface assigned to the link called "link name"  in the first virtual machine in the group   || 
-|| $NodeGroup0.get(0).Name()  ||  Refers to the name assigned by ORCA to the first virtual machine in the group  || 
-
+| $NodeGroup0.get(0).IP("link name") | Refers to the IP address of interface assigned to the link called "link name"  in the first virtual machine in the group |
+|--- |--- |
+| $NodeGroup0.get(0).MAC("link name")  |  Refers to the MAC of the interface assigned to the link called "link name"  in the first virtual machine in the group   | 
+| $NodeGroup0.get(0).Name()  |  Refers to the name assigned by ORCA to the first virtual machine in the group  | 
 
 The following is an example post boot script that adds an entry to the /etc/hosts file for each of the instances in the request and sets the hostname of each instance to an appropriate value.  In this particular example, the first virtual machine in the group is assumed to be a master node named "master" while the remaining nodes are named "NodeGroup-1", "NodeGroup-2", etc.. The names of the group and node correspond to names in the screen shot. Note the use of the #foreach macro that allows for generation of code - the resulting script after the processing has multiple 'echo' lines.
 
