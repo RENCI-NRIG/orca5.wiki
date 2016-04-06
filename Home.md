@@ -3,3 +3,4 @@
 'Doclets' of documentation:
 
 * [[Postboot scripts | velocity-templates]]
+* [[Development VM | dev-vm]]
