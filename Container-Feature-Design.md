@@ -3,7 +3,7 @@ Documenting / discussing design decisions for [#115](https://github.com/RENCI-NR
 ## Container Images
 Currently undecided.
 1. User must post image to central Docker Hub Registry?
-1. Images will be stored in ImageProxy?
+1. Images will be managed by/via ImageProxy?
 1. Allow user- or RENCI- controlled private Docker Registries?
 
 ### Image Caching
