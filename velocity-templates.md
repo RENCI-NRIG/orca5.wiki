@@ -13,12 +13,12 @@ ORCA templates follow the Velocity syntax which can be used to replace several k
 
 | Velocity variable | Description  |
 |---|---  
-| $self  |  Refers to the virtual machine on which the script will be executed  |
-| $<nodeName>   | Refers to the virtual machine with the specified name (as in $node1) |
-| $<groupName>   | Refers to a group of virtual machines (as an array; as in $group1) |
-| $sliceName  |  Refers to the name/urn of the slice  | 
-| $userDN  |  Refers to the user who created the slice  |
-| $sliceID  |  Refers to the guid ID of the slice  | 
+| `$self`  |  Refers to the virtual machine on which the script will be executed  |
+| `$<nodeName>`  | Refers to the virtual machine with the specified name (as in $node1) |
+| `$<groupName>`   | Refers to a group of virtual machines (as an array; as in $group1) |
+| `$sliceName`  |  Refers to the name/urn of the slice  | 
+| `$userDN`  |  Refers to the user who created the slice  |
+| `$sliceID`  |  Refers to the guid ID of the slice  | 
 
 
 The $self and $<nodeName> variables refer to individual virtual machine objects.   These objects 
