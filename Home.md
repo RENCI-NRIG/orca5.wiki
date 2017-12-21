@@ -4,3 +4,4 @@
 
 * [[Postboot scripts | velocity-templates]]
 * [[Development VM | Development-vm]]
+* [[Information models | Information-model]]
