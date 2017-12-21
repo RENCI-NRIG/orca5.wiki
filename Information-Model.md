@@ -1,6 +1,6 @@
 Described here are ORCA information models
 
 * [[ Overview | model-overview ]]
-* [[ Request models | model-request ]]
+* [[ Request models | Request-Models ]]
 * [[ Manifest models | model-manifest ]]
 * [[ Resource models | model-resource ]]
