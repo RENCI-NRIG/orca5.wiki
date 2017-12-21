@@ -1,3 +1,5 @@
+Request models represent requests for specific topologies to ORCA controllers. 
+
 ## Node types
 
 ## Connections and Interfaces
