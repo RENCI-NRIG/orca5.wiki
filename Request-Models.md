@@ -1,7 +1,7 @@
-# Node types
+## Node types
 
-# Connections and Interfaces
+## Connections and Interfaces
 
-# Stitchports
+## Stitchports
 
-# Storage
+## Storage
