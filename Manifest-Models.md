@@ -31,7 +31,7 @@ Simple links reuse the request object, tagging it as a NetworkConnection and add
     <j.15:quantumNetUUID>ec5151e5-572d-46f8-96ab-dafc46bb6f68</j.15:quantumNetUUID>
   </rdf:Description>
 ```
-
+rdfs:label refers to the VLAN tag used for the connection. Bandwidth is requests in bits-per-second. 
 ### Broadcast connections
 
 ## Relating to request models
