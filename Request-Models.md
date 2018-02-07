@@ -16,9 +16,9 @@ A point-to-point connection between two nodes is declared a NetworkConnection an
     <rdf:type rdf:resource="http://geni-orca.renci.org/owl/topology.owl#NetworkConnection"/>
   </rdf:Description>
 ```
-Note that there is no difference whether the requested connection connects multiple domains - that is determined by investigating the connected nodes via the hasInterface property. 
+Note that there is no difference whether the requested connection connects multiple domains - that is determined by investigating the connected nodes via the _hasInterface_ property. 
 
-Bandwidth is requested in bits-per-second. Layer must be declared as ethernet.owl#EthernetNetworkElement and is the only layer supported at this time. 
+Bandwidth is requested in bits-per-second. Layer must be declared as _ethernet.owl#EthernetNetworkElement_ and is the only layer supported at this time. 
 
 ### Labels: IP Addresses and VLAN tags
 
