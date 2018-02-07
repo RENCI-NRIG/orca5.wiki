@@ -18,6 +18,8 @@ A point-to-point connection between two nodes is declared a NetworkConnection an
 ```
 Note that there is no difference whether the requested connection connects multiple domains - that is determined by investigating the connected nodes via the hasInterface property. 
 
+Bandwidth is requested in bits-per-second. Layer must be declared as ethernet.owl#EthernetNetworkElement and is the only layer supported at this time. 
+
 ### Labels: IP Addresses and VLAN tags
 
 ## Stitchports
